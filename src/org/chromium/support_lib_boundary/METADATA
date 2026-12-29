@@ -1,0 +1,20 @@
+# Format: google3/devtools/metadata/metadata.proto (go/google3metadata)
+
+name: "android_webview/support_library/boundary_interfaces"
+description: "Boundary interfaces for the Android WebView Support Library (AndroidX WebKit)."
+
+third_party {
+  identifier {
+    type: "Git"
+    value: "https://chromium.googlesource.com/chromium/src"
+    version: "3980a59fe19d22345d3f3b5fa1c4e0727cfc8246"
+    primary_source: true
+  }
+  version: "3980a59fe19d22345d3f3b5fa1c4e0727cfc8246"
+  last_upgrade_date {
+    year: 2026
+    month: 12
+    day: 21
+  }
+  license_type: NOTICE
+}
